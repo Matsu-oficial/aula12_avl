@@ -22,11 +22,11 @@ public class MenuAVL {
                 case 1:
                     System.out.print("Informe valor a ser inserido: ");
                     int valor = le.nextInt();
-
+                    avl.root = avl.inserirH(avl.root, valor);
                     break;
                 case 2:
                     System.out.println("Apresentacao da AVL");
-
+                    avl.mostraFB(avl.root);
                     break;
                 default:
                     System.out.println("Opcao invalida");
